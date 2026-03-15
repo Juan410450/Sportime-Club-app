@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Sportime Club App</string>
+    <string name="titulo_app">Sportime Club</string>
+    <string name="bienvenida">Bienvenido al club deportivo</string>
+    <string name="btn_inscribirse">Inscribirse</string>
+
+    <string name="titulo_formulario">Formulario de inscripción</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_edad">Edad</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="seleccionar_deporte">Selecciona un deporte</string>
+    <string name="btn_enviar">Enviar inscripción</string>
+
+    <string name="deporte_futbol">Fútbol</string>
+    <string name="deporte_baloncesto">Baloncesto</string>
+    <string name="deporte_natacion">Natación</string>
+    <string name="deporte_atletismo">Atletismo</string>
+    <string name="deporte_voleibol">Voleibol</string>
+    <string name="deporte_tenis">Tenis</string>
+    <string name="deporte_ciclismo">Ciclismo</string>
+    <string name="deporte_boxeo">Boxeo</string>
+    <string name="deporte_gimnasia">Gimnasia</string>
+    <string name="deporte_taekwondo">Taekwondo</string>
+    <string name="deporte_judo">Judo</string>
+    <string name="deporte_beisbol">Béisbol</string>
+    <string name="deporte_rugby">Rugby</string>
+    <string name="deporte_pingpong">Tenis de mesa</string>
+    <string name="deporte_escalada">Escalada</string>
+
+    <string name="titulo_confirmacion">Inscripción Exitosa</string>
+    <string name="mensaje_confirmacion">Gracias por registrarte en nuestro club deportivo.</string>
+    <string name="datos_usuario">Datos de tu inscripción:</string>
+    <string name="btn_finalizar">Finalizar</string>
+    <string name="btn_volver">Volver</string>
+    <string name="logo_del_club">Logo del club</string>
+</resources>

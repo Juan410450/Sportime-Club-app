@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Imagen o logo del club -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/logo_club"
+        android:contentDescription="@string/logo_del_club"
+        android:layout_marginBottom="10dp"
+        android:scaleType="fitCenter" />
+
+    <!-- Título principal -->
+    <TextView
+        android:text="@string/titulo_app"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Mensaje de bienvenida -->
+    <TextView
+        android:text="@string/bienvenida"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Botón de inscribirse con estilo -->
+    <Button
+        android:id="@+id/btnInscribirse"
+        android:text="@string/btn_inscribirse"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/purple_500"
+        android:padding="15dp"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:elevation="5dp"/>
+
+</LinearLayout>
